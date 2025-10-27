@@ -1,0 +1,58 @@
+body {
+  /* font-family: Arial, sans-serif; */
+  font-family: 'Times New Roman', Times, serif;
+  padding: 20px;
+  background: #FCE7C8;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.search-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+
+}
+
+input, select, button {
+  padding: 10px;
+  font-size: 16px;
+  background-color:#FFC29B ;
+   border-radius: 10px;
+   border: none;
+   box-shadow: 3px 3px 3px black;
+   transform: scale(1.5s);
+   transition: all ease-in-out 0.3s;
+
+}
+
+#results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.book-card {
+  background: #F39F9F;
+  padding: 10px;
+  border: 1px solid black;
+  box-shadow: 3px 3px 3px black;
+  border-radius: 40px;
+  text-align: center;
+  transition: all ease-in-out 0.3s;
+}
+
+.book-card img {
+  width: 100px;
+  height: auto;
+}
+
+input:hover,
+select:hover,
+button:hover,
+.book-card:hover{
+  transform: scale(1.05);
+}
